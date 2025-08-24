@@ -49,10 +49,8 @@ instance/
 **/.env
 .env.local
 **/.env.local
-# keep sample envs & Vite mode envs you intend to commit
+# keep sample envs only
 !**/.env.example
-!Frontend/client/.env.development
-!Frontend/client/.env.production
 
 # -------------------------------------------------
 # Logs & reports
