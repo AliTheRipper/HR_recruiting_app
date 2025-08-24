@@ -1,0 +1,72 @@
+# -------------------------------------------------
+# OS / Editors
+# -------------------------------------------------
+.DS_Store
+Thumbs.db
+desktop.ini
+*.swp
+*.swo
+*.orig
+*.bak
+*.tmp
+.idea/
+.vscode/
+.vs/
+
+# -------------------------------------------------
+# Python (Flask backend)
+# -------------------------------------------------
+__pycache__/
+*.py[cod]
+*$py.class
+.python-version
+.pytest_cache/
+.mypy_cache/
+.tox/
+.venv/
+venv/
+ENV/
+.eggs/
+*.egg-info/
+build/
+dist/
+instance/
+*.log
+
+# -------------------------------------------------
+# Node / Vite (Vue frontend)
+# -------------------------------------------------
+**/node_modules/
+**/.vite/
+**/.cache/
+# Built assets (we build in Docker). If you choose to commit dist, remove this line.
+**/dist/
+
+# -------------------------------------------------
+# Env files (keep examples)
+# -------------------------------------------------
+.env
+**/.env
+.env.local
+**/.env.local
+# keep sample envs & Vite mode envs you intend to commit
+!**/.env.example
+!Frontend/client/.env.development
+!Frontend/client/.env.production
+
+# -------------------------------------------------
+# Logs & reports
+# -------------------------------------------------
+*.log
+npm-debug.log*
+yarn-error.log*
+pnpm-debug.log*
+coverage/
+
+# -------------------------------------------------
+# Misc
+# -------------------------------------------------
+*.tar
+*.tar.gz
+*.zip
+*.7z
